@@ -1,0 +1,41 @@
+# 数据文件（不上传）
+data/
+real_data/
+real_data_sample/
+real_data_large/
+full_mimic_data/
+*.csv
+*.json
+
+# 但保留结果文件
+!results/*.json
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+
+# 临时文件
+*.tmp
+*.temp

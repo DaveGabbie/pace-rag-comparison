@@ -1,0 +1,896 @@
+{
+  "analysis_date": "2026-04-12T20:58:49.189461",
+  "results": {
+    "our_rag_basic": {
+      "num_samples": 20,
+      "macro_f1": 0.2367,
+      "macro_precision": 0.2367,
+      "macro_recall": 0.2367,
+      "results": [
+        {
+          "subject_id": 1080,
+          "hadm_id": 10080,
+          "diagnoses": [
+            "Type 2 diabetes mellitus without complications",
+            "Essential hypertension",
+            "Low back pain"
+          ],
+          "ground_truth": [
+            "Warfarin",
+            "Metoprolol",
+            "Tramadol"
+          ],
+          "predicted": [
+            "sertraline",
+            "tramadol",
+            "amlodipine"
+          ],
+          "f1": 0.3333333333333333,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333
+        },
+        {
+          "subject_id": 1081,
+          "hadm_id": 10081,
+          "diagnoses": [
+            "Unspecified dementia",
+            "Type 2 diabetes mellitus without complications",
+            "Chronic obstructive pulmonary disease"
+          ],
+          "ground_truth": [
+            "Amlodipine",
+            "Furosemide",
+            "Atorvastatin",
+            "Metformin"
+          ],
+          "predicted": [
+            "sertraline",
+            "tramadol",
+            "amlodipine",
+            "warfarin"
+          ],
+          "f1": 0.25,
+          "precision": 0.25,
+          "recall": 0.25
+        },
+        {
+          "subject_id": 1082,
+          "hadm_id": 10082,
+          "diagnoses": [
+            "Chronic obstructive pulmonary disease"
+          ],
+          "ground_truth": [
+            "Levothyroxine",
+            "Amlodipine",
+            "Escitalopram"
+          ],
+          "predicted": [
+            "furosemide",
+            "insulin",
+            "omeprazole"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1083,
+          "hadm_id": 10083,
+          "diagnoses": [
+            "Gastro-esophageal reflux disease with esophagitis",
+            "Heart failure, unspecified",
+            "Low back pain"
+          ],
+          "ground_truth": [
+            "Gabapentin",
+            "Amlodipine",
+            "Losartan"
+          ],
+          "predicted": [
+            "sertraline",
+            "tramadol",
+            "amlodipine"
+          ],
+          "f1": 0.3333333333333333,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333
+        },
+        {
+          "subject_id": 1084,
+          "hadm_id": 10084,
+          "diagnoses": [
+            "Chronic kidney disease, unspecified"
+          ],
+          "ground_truth": [
+            "Insulin",
+            "Atorvastatin",
+            "Tramadol",
+            "Amlodipine"
+          ],
+          "predicted": [
+            "clopidogrel",
+            "gabapentin",
+            "insulin",
+            "escitalopram"
+          ],
+          "f1": 0.25,
+          "precision": 0.25,
+          "recall": 0.25
+        },
+        {
+          "subject_id": 1085,
+          "hadm_id": 10085,
+          "diagnoses": [
+            "Chronic obstructive pulmonary disease",
+            "Type 2 diabetes mellitus without complications"
+          ],
+          "ground_truth": [
+            "Amlodipine",
+            "Warfarin",
+            "Omeprazole"
+          ],
+          "predicted": [
+            "sertraline",
+            "tramadol",
+            "amlodipine"
+          ],
+          "f1": 0.3333333333333333,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333
+        },
+        {
+          "subject_id": 1086,
+          "hadm_id": 10086,
+          "diagnoses": [
+            "Hyperlipidemia, unspecified",
+            "Type 2 diabetes mellitus without complications"
+          ],
+          "ground_truth": [
+            "Clopidogrel",
+            "Amlodipine",
+            "Tramadol",
+            "Prednisone"
+          ],
+          "predicted": [
+            "sertraline",
+            "tramadol",
+            "amlodipine",
+            "warfarin"
+          ],
+          "f1": 0.5,
+          "precision": 0.5,
+          "recall": 0.5
+        },
+        {
+          "subject_id": 1087,
+          "hadm_id": 10087,
+          "diagnoses": [
+            "Hyperlipidemia, unspecified"
+          ],
+          "ground_truth": [
+            "Escitalopram",
+            "Metformin"
+          ],
+          "predicted": [
+            "escitalopram",
+            "losartan"
+          ],
+          "f1": 0.5,
+          "precision": 0.5,
+          "recall": 0.5
+        },
+        {
+          "subject_id": 1088,
+          "hadm_id": 10088,
+          "diagnoses": [
+            "Type 2 diabetes mellitus without complications"
+          ],
+          "ground_truth": [
+            "Hydrochlorothiazide",
+            "Clopidogrel",
+            "Albuterol"
+          ],
+          "predicted": [
+            "lisinopril",
+            "insulin",
+            "sertraline"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1089,
+          "hadm_id": 10089,
+          "diagnoses": [
+            "Heart failure, unspecified"
+          ],
+          "ground_truth": [
+            "Levothyroxine",
+            "Gabapentin"
+          ],
+          "predicted": [
+            "losartan",
+            "lisinopril"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1090,
+          "hadm_id": 10090,
+          "diagnoses": [
+            "Gastro-esophageal reflux disease with esophagitis",
+            "Atherosclerotic heart disease"
+          ],
+          "ground_truth": [
+            "Hydrochlorothiazide",
+            "Gabapentin",
+            "Sertraline"
+          ],
+          "predicted": [
+            "sertraline",
+            "tramadol",
+            "amlodipine"
+          ],
+          "f1": 0.3333333333333333,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333
+        },
+        {
+          "subject_id": 1091,
+          "hadm_id": 10091,
+          "diagnoses": [
+            "Low back pain"
+          ],
+          "ground_truth": [
+            "Omeprazole",
+            "Amlodipine",
+            "Atorvastatin",
+            "Hydrochlorothiazide"
+          ],
+          "predicted": [
+            "tramadol",
+            "clopidogrel",
+            "levothyroxine",
+            "sertraline"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1092,
+          "hadm_id": 10092,
+          "diagnoses": [
+            "Heart failure, unspecified"
+          ],
+          "ground_truth": [
+            "Furosemide",
+            "Amlodipine",
+            "Gabapentin",
+            "Clopidogrel",
+            "Lisinopril"
+          ],
+          "predicted": [
+            "losartan",
+            "lisinopril",
+            "sertraline",
+            "gabapentin",
+            "pantoprazole"
+          ],
+          "f1": 0.4000000000000001,
+          "precision": 0.4,
+          "recall": 0.4
+        },
+        {
+          "subject_id": 1093,
+          "hadm_id": 10093,
+          "diagnoses": [
+            "Essential hypertension",
+            "Low back pain"
+          ],
+          "ground_truth": [
+            "Escitalopram",
+            "Losartan",
+            "Insulin"
+          ],
+          "predicted": [
+            "sertraline",
+            "tramadol",
+            "amlodipine"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1094,
+          "hadm_id": 10094,
+          "diagnoses": [
+            "Gastro-esophageal reflux disease with esophagitis",
+            "Chronic kidney disease, unspecified"
+          ],
+          "ground_truth": [
+            "Losartan",
+            "Gabapentin",
+            "Insulin"
+          ],
+          "predicted": [
+            "sertraline",
+            "tramadol",
+            "amlodipine"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1095,
+          "hadm_id": 10095,
+          "diagnoses": [
+            "Hyperlipidemia, unspecified",
+            "Gastro-esophageal reflux disease with esophagitis"
+          ],
+          "ground_truth": [
+            "Amlodipine",
+            "Metformin"
+          ],
+          "predicted": [
+            "sertraline",
+            "tramadol"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1096,
+          "hadm_id": 10096,
+          "diagnoses": [
+            "Chronic obstructive pulmonary disease"
+          ],
+          "ground_truth": [
+            "Omeprazole",
+            "Escitalopram",
+            "Furosemide"
+          ],
+          "predicted": [
+            "furosemide",
+            "insulin",
+            "omeprazole"
+          ],
+          "f1": 0.6666666666666666,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666
+        },
+        {
+          "subject_id": 1097,
+          "hadm_id": 10097,
+          "diagnoses": [
+            "Chronic obstructive pulmonary disease",
+            "Essential hypertension"
+          ],
+          "ground_truth": [
+            "Atorvastatin",
+            "Sertraline"
+          ],
+          "predicted": [
+            "sertraline",
+            "tramadol"
+          ],
+          "f1": 0.5,
+          "precision": 0.5,
+          "recall": 0.5
+        },
+        {
+          "subject_id": 1098,
+          "hadm_id": 10098,
+          "diagnoses": [
+            "Hyperlipidemia, unspecified",
+            "Essential hypertension",
+            "Unspecified dementia"
+          ],
+          "ground_truth": [
+            "Amlodipine",
+            "Furosemide",
+            "Gabapentin"
+          ],
+          "predicted": [
+            "sertraline",
+            "tramadol",
+            "amlodipine"
+          ],
+          "f1": 0.3333333333333333,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333
+        },
+        {
+          "subject_id": 1099,
+          "hadm_id": 10099,
+          "diagnoses": [
+            "Essential hypertension"
+          ],
+          "ground_truth": [
+            "Atorvastatin",
+            "Pantoprazole",
+            "Albuterol",
+            "Amlodipine"
+          ],
+          "predicted": [
+            "gabapentin",
+            "omeprazole",
+            "levothyroxine",
+            "metformin"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      ]
+    },
+    "our_rag_improved": {
+      "num_samples": 20,
+      "macro_f1": 0.1983,
+      "macro_precision": 0.1983,
+      "macro_recall": 0.1983,
+      "results": [
+        {
+          "subject_id": 1080,
+          "hadm_id": 10080,
+          "diagnoses": [
+            "Type 2 diabetes mellitus without complications",
+            "Essential hypertension",
+            "Low back pain"
+          ],
+          "ground_truth": [
+            "Warfarin",
+            "Metoprolol",
+            "Tramadol"
+          ],
+          "predicted": [
+            "prednisone",
+            "lisinopril",
+            "sertraline"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1081,
+          "hadm_id": 10081,
+          "diagnoses": [
+            "Unspecified dementia",
+            "Type 2 diabetes mellitus without complications",
+            "Chronic obstructive pulmonary disease"
+          ],
+          "ground_truth": [
+            "Amlodipine",
+            "Furosemide",
+            "Atorvastatin",
+            "Metformin"
+          ],
+          "predicted": [
+            "donepezil",
+            "memantine",
+            "rivastigmine",
+            "metformin"
+          ],
+          "f1": 0.25,
+          "precision": 0.25,
+          "recall": 0.25
+        },
+        {
+          "subject_id": 1082,
+          "hadm_id": 10082,
+          "diagnoses": [
+            "Chronic obstructive pulmonary disease"
+          ],
+          "ground_truth": [
+            "Levothyroxine",
+            "Amlodipine",
+            "Escitalopram"
+          ],
+          "predicted": [
+            "insulin",
+            "furosemide",
+            "sertraline"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1083,
+          "hadm_id": 10083,
+          "diagnoses": [
+            "Gastro-esophageal reflux disease with esophagitis",
+            "Heart failure, unspecified",
+            "Low back pain"
+          ],
+          "ground_truth": [
+            "Gabapentin",
+            "Amlodipine",
+            "Losartan"
+          ],
+          "predicted": [
+            "amlodipine",
+            "omeprazole",
+            "escitalopram"
+          ],
+          "f1": 0.3333333333333333,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333
+        },
+        {
+          "subject_id": 1084,
+          "hadm_id": 10084,
+          "diagnoses": [
+            "Chronic kidney disease, unspecified"
+          ],
+          "ground_truth": [
+            "Insulin",
+            "Atorvastatin",
+            "Tramadol",
+            "Amlodipine"
+          ],
+          "predicted": [
+            "insulin",
+            "hydrochlorothiazide",
+            "epoetin",
+            "calcitriol"
+          ],
+          "f1": 0.25,
+          "precision": 0.25,
+          "recall": 0.25
+        },
+        {
+          "subject_id": 1085,
+          "hadm_id": 10085,
+          "diagnoses": [
+            "Chronic obstructive pulmonary disease",
+            "Type 2 diabetes mellitus without complications"
+          ],
+          "ground_truth": [
+            "Amlodipine",
+            "Warfarin",
+            "Omeprazole"
+          ],
+          "predicted": [
+            "metformin",
+            "insulin",
+            "glipizide"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1086,
+          "hadm_id": 10086,
+          "diagnoses": [
+            "Hyperlipidemia, unspecified",
+            "Type 2 diabetes mellitus without complications"
+          ],
+          "ground_truth": [
+            "Clopidogrel",
+            "Amlodipine",
+            "Tramadol",
+            "Prednisone"
+          ],
+          "predicted": [
+            "sertraline",
+            "lisinopril",
+            "warfarin",
+            "atorvastatin"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1087,
+          "hadm_id": 10087,
+          "diagnoses": [
+            "Hyperlipidemia, unspecified"
+          ],
+          "ground_truth": [
+            "Escitalopram",
+            "Metformin"
+          ],
+          "predicted": [
+            "escitalopram",
+            "metformin"
+          ],
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        {
+          "subject_id": 1088,
+          "hadm_id": 10088,
+          "diagnoses": [
+            "Type 2 diabetes mellitus without complications"
+          ],
+          "ground_truth": [
+            "Hydrochlorothiazide",
+            "Clopidogrel",
+            "Albuterol"
+          ],
+          "predicted": [
+            "insulin",
+            "lisinopril",
+            "metformin"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1089,
+          "hadm_id": 10089,
+          "diagnoses": [
+            "Heart failure, unspecified"
+          ],
+          "ground_truth": [
+            "Levothyroxine",
+            "Gabapentin"
+          ],
+          "predicted": [
+            "amlodipine",
+            "losartan"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1090,
+          "hadm_id": 10090,
+          "diagnoses": [
+            "Gastro-esophageal reflux disease with esophagitis",
+            "Atherosclerotic heart disease"
+          ],
+          "ground_truth": [
+            "Hydrochlorothiazide",
+            "Gabapentin",
+            "Sertraline"
+          ],
+          "predicted": [
+            "lisinopril",
+            "omeprazole",
+            "aspirin"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1091,
+          "hadm_id": 10091,
+          "diagnoses": [
+            "Low back pain"
+          ],
+          "ground_truth": [
+            "Omeprazole",
+            "Amlodipine",
+            "Atorvastatin",
+            "Hydrochlorothiazide"
+          ],
+          "predicted": [
+            "tramadol",
+            "levothyroxine",
+            "amlodipine",
+            "warfarin"
+          ],
+          "f1": 0.25,
+          "precision": 0.25,
+          "recall": 0.25
+        },
+        {
+          "subject_id": 1092,
+          "hadm_id": 10092,
+          "diagnoses": [
+            "Heart failure, unspecified"
+          ],
+          "ground_truth": [
+            "Furosemide",
+            "Amlodipine",
+            "Gabapentin",
+            "Clopidogrel",
+            "Lisinopril"
+          ],
+          "predicted": [
+            "amlodipine",
+            "losartan",
+            "clopidogrel",
+            "furosemide",
+            "lisinopril"
+          ],
+          "f1": 0.8000000000000002,
+          "precision": 0.8,
+          "recall": 0.8
+        },
+        {
+          "subject_id": 1093,
+          "hadm_id": 10093,
+          "diagnoses": [
+            "Essential hypertension",
+            "Low back pain"
+          ],
+          "ground_truth": [
+            "Escitalopram",
+            "Losartan",
+            "Insulin"
+          ],
+          "predicted": [
+            "gabapentin",
+            "levothyroxine",
+            "clopidogrel"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1094,
+          "hadm_id": 10094,
+          "diagnoses": [
+            "Gastro-esophageal reflux disease with esophagitis",
+            "Chronic kidney disease, unspecified"
+          ],
+          "ground_truth": [
+            "Losartan",
+            "Gabapentin",
+            "Insulin"
+          ],
+          "predicted": [
+            "omeprazole",
+            "lisinopril",
+            "levothyroxine"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1095,
+          "hadm_id": 10095,
+          "diagnoses": [
+            "Hyperlipidemia, unspecified",
+            "Gastro-esophageal reflux disease with esophagitis"
+          ],
+          "ground_truth": [
+            "Amlodipine",
+            "Metformin"
+          ],
+          "predicted": [
+            "amlodipine",
+            "omeprazole"
+          ],
+          "f1": 0.5,
+          "precision": 0.5,
+          "recall": 0.5
+        },
+        {
+          "subject_id": 1096,
+          "hadm_id": 10096,
+          "diagnoses": [
+            "Chronic obstructive pulmonary disease"
+          ],
+          "ground_truth": [
+            "Omeprazole",
+            "Escitalopram",
+            "Furosemide"
+          ],
+          "predicted": [
+            "insulin",
+            "furosemide",
+            "sertraline"
+          ],
+          "f1": 0.3333333333333333,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333
+        },
+        {
+          "subject_id": 1097,
+          "hadm_id": 10097,
+          "diagnoses": [
+            "Chronic obstructive pulmonary disease",
+            "Essential hypertension"
+          ],
+          "ground_truth": [
+            "Atorvastatin",
+            "Sertraline"
+          ],
+          "predicted": [
+            "gabapentin",
+            "prednisone"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1098,
+          "hadm_id": 10098,
+          "diagnoses": [
+            "Hyperlipidemia, unspecified",
+            "Essential hypertension",
+            "Unspecified dementia"
+          ],
+          "ground_truth": [
+            "Amlodipine",
+            "Furosemide",
+            "Gabapentin"
+          ],
+          "predicted": [
+            "losartan",
+            "atorvastatin",
+            "simvastatin"
+          ],
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        {
+          "subject_id": 1099,
+          "hadm_id": 10099,
+          "diagnoses": [
+            "Essential hypertension"
+          ],
+          "ground_truth": [
+            "Atorvastatin",
+            "Pantoprazole",
+            "Albuterol",
+            "Amlodipine"
+          ],
+          "predicted": [
+            "gabapentin",
+            "lisinopril",
+            "amlodipine",
+            "losartan"
+          ],
+          "f1": 0.25,
+          "precision": 0.25,
+          "recall": 0.25
+        }
+      ]
+    },
+    "pace_rag_paper": {
+      "mimic_iv": {
+        "f1": 0.4722,
+        "precision": null,
+        "recall": null
+      },
+      "parkinsons": {
+        "f1": 0.8084,
+        "precision": null,
+        "recall": null
+      }
+    }
+  },
+  "key_findings": {
+    "best_our_f1": 0.2367,
+    "pace_rag_f1": 0.4722,
+    "performance_gap": 0.23550000000000001,
+    "limitations": [
+      "数据规模: 我们只有 100 患者，PACE-RAG 使用完整 MIMIC-IV (数千患者)",
+      "嵌入模型: 我们使用简单哈希嵌入，PACE-RAG 使用预训练语义嵌入",
+      "生成能力: 我们基于统计规则，PACE-RAG 使用 LLM 生成个性化推荐",
+      "验证机制: 我们没有验证，PACE-RAG 有 Delta Verifier",
+      "临床知识: 我们只有简单规则，PACE-RAG 整合完整临床指南"
+    ],
+    "improvement_directions": [
+      "使用预训练语义嵌入模型 (sentence-transformers)",
+      "集成开源 LLM (如 Qwen-7B) 进行推荐生成",
+      "实现简单的验证机制检查推荐合理性",
+      "扩大数据规模，使用真实 MIMIC-IV 数据",
+      "构建更完整的临床知识库和药物相互作用数据库",
+      "实现多轮检索和生成，类似 PACE-RAG 的 RAG 流程"
+    ]
+  },
+  "conclusion": "我们的简单 RAG 系统在模拟数据上实现了基础性能，但与 PACE-RAG 的性能差距主要来自数据规模、嵌入模型、生成能力和临床知识的差异。通过集成预训练嵌入、LLM 生成和验证机制，有望显著缩小差距。"
+}

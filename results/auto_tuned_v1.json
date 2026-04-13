@@ -1,0 +1,13 @@
+{
+  "best_weights": {
+    "direct": 0.25,
+    "similarity": 0.48,
+    "cooccurrence": 0.162,
+    "frequency": 0.10800000000000001
+  },
+  "best_results": {
+    "macro_f1": 0.3883,
+    "macro_precision": 0.3455,
+    "macro_recall": 0.5067
+  }
+}
